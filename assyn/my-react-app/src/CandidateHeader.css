@@ -1,0 +1,344 @@
+
+.candidate-header {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 8px 12px;
+}
+
+.candidate-header-inner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Logo */
+.candidate-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.candidate-logo {
+  display: block;
+  width: 70px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* Navigation */
+.candidate-navigation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 24px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.candidate-nav-link {
+  color: #2878d0 !important;
+  font-size: 20px;
+  font-weight: 400;
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 8px 0 !important;
+}
+
+.candidate-nav-link:hover {
+  color: #155ca8 !important;
+}
+
+/* Notification and account controls */
+.candidate-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.notification-button {
+  width: 40px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border: 2px solid #888;
+  color: #111;
+  padding: 0;
+  cursor: pointer;
+}
+
+.candidate-account {
+  min-height: 48px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 5px;
+  background-color: #eeeeee;
+  border: 2px solid #888;
+  color: #111;
+  padding: 8px 7px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.candidate-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.candidate-name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.account-chevron {
+  flex-shrink: 0;
+}
+
+/* Keep all header items in one line on smaller screens */
+@media (max-width: 900px) {
+  .candidate-header-inner {
+    gap: 14px;
+  }
+
+  .candidate-navigation {
+    gap: 14px;
+  }
+
+  .candidate-nav-link {
+    font-size: 15px;
+  }
+
+  .candidate-logo {
+    width: 55px;
+    height: 50px;
+  }
+
+  .candidate-name {
+    font-size: 13px;
+  }
+}
+
+
+
+
+
+
+/* 
+/* CandidateHeader.css */
+
+.candidate-header {
+  width: 100%;
+  height: 74px;
+  background-color: #ffffff;
+  border-top: 3px solid #333333;
+  border-bottom: 1px solid #e7e7e7;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  z-index: 1000;
+}
+
+.candidate-header-inner {
+  height: 100%;
+  padding-left: 38px;
+  padding-right: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand logo */
+.candidate-brand {
+  display: flex;
+  align-items: center;
+  flex: 0 0 120px;
+  text-decoration: none;
+}
+
+.candidate-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Center navigation */
+.candidate-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 31px;
+  height: 100%;
+}
+
+.candidate-navigation .candidate-nav-link {
+  color: #626262;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.candidate-navigation .candidate-nav-link:hover {
+  color: #111111;
+}
+
+.candidate-navigation .selected-nav {
+  color: #171717;
+  font-weight: 700;
+}
+
+/* Right-side actions */
+.candidate-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  flex: 0 0 230px;
+}
+
+.notification-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #f7f7f4;
+  color: #202020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.notification-button:hover {
+  background: #eeeeea;
+}
+
+/* Candidate profile */
+.candidate-account {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: #171717;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.candidate-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #9aca3c;
+  color: #252525;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.candidate-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.account-chevron {
+  color: #555555;
+  flex-shrink: 0;
+  margin-left: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 1100px) {
+  .candidate-header-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .candidate-navigation {
+    gap: 18px;
+  }
+
+  .candidate-actions {
+    flex-basis: 210px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 850px) {
+  .candidate-header {
+    height: auto;
+    min-height: 70px;
+  }
+
+  .candidate-header-inner {
+    min-height: 70px;
+    flex-wrap: wrap;
+    row-gap: 12px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .candidate-brand {
+    flex: 1;
+  }
+
+  .candidate-navigation {
+    order: 3;
+    flex: 0 0 100%;
+    justify-content: flex-start;
+    gap: 24px;
+    overflow-x: auto;
+    min-height: 30px;
+    padding: 5px 0;
+  }
+
+  .candidate-actions {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .candidate-header-inner {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .candidate-navigation {
+    gap: 20px;
+  }
+
+  .candidate-navigation .candidate-nav-link {
+    font-size: 13px;
+  }
+
+  .candidate-name {
+    display: none;
+  }
+
+  .candidate-actions {
+    gap: 10px;
+  }
+} */
