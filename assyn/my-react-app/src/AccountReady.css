@@ -1,0 +1,125 @@
+
+/* Full page background and centering */
+.account-ready-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  background-color: #f5f6f5;
+}
+
+/* Main white card */
+.account-ready-card {
+  width: 100%;
+  max-width: 480px;
+  min-height: 414px;
+  padding: 44px 44px 34px;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  border: 1px solid #d8d8d8;
+  border-radius: 21px;
+  box-shadow: none;
+}
+
+/* Green circle with checkmark */
+.success-icon {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 19px;
+  color: #101b08;
+  background-color: #9aca3c;
+  border-radius: 50%;
+}
+
+/* Main heading */
+.account-ready-title {
+  margin: 0 0 15px;
+  color: #111111;
+  font-size: 39px;
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+/* Supporting description */
+.account-ready-description {
+  max-width: 390px;
+  margin: 0 0 23px;
+  color: #707070;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* Main green call-to-action */
+.create-profile-button {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 16px;
+  color: #111111;
+  background-color: #9aca3c;
+  border: 1px solid #9aca3c;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: none;
+  transition: background-color 0.2s ease;
+}
+
+.create-profile-button:hover,
+.create-profile-button:focus,
+.create-profile-button:active {
+  color: #111111 !important;
+  background-color: #8cba30 !important;
+  border-color: #8cba30 !important;
+  box-shadow: none !important;
+}
+
+/* Secondary action */
+.later-button {
+  margin-top: 10px;
+  padding: 0;
+  color: #555555;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.later-button:hover {
+  color: #111111;
+  text-decoration: underline;
+}
+
+/* Responsive layout */
+@media (max-width: 500px) {
+  .account-ready-page {
+    padding: 12px;
+  }
+
+  .account-ready-card {
+    min-height: auto;
+    padding: 40px 24px 30px;
+    border-radius: 20px;
+  }
+
+  .account-ready-title {
+    font-size: clamp(27px, 7.5vw, 36px);
+    letter-spacing: -1px;
+    white-space: normal;
+  }
+
+  .account-ready-description {
+    font-size: 15px;
+    line-height: 23px;
+  }
+}
